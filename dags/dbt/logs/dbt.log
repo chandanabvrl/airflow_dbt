@@ -1,0 +1,42 @@
+[0m19:14:41.919951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D09DACC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D0A958390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D0A95A8D0>]}
+
+
+============================== 19:14:41.925419 | 12011951-5149-4356-a8d9-0d0318b95798 ==============================
+[0m19:14:41.925419 [info ] [MainThread]: Running with dbt=1.7.19
+[0m19:14:41.928010 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\chan\\.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt init', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m19:15:17.936150 [debug] [MainThread]: Starter project path: C:\Users\chan\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\include\starter_project
+[0m19:15:18.105796 [info ] [MainThread]: 
+Your new dbt project "cosmosproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:15:18.108255 [info ] [MainThread]: Setting up your profile.
+[0m19:21:53.895482 [info ] [MainThread]: Profile cosmosproject written to C:\Users\chan\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:21:53.898767 [debug] [MainThread]: Command `dbt init` succeeded at 19:21:53.898767 after 432.04 seconds
+[0m19:21:53.902483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D0A312450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D03AEC050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028D0A98F410>]}
+[0m19:21:53.904092 [debug] [MainThread]: Flushing usage events
+[0m09:48:31.488901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002174C016750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002174AE7A810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002174C036A50>]}
+
+
+============================== 09:48:31.495843 | fbd4ed27-af9d-437a-b4b8-0bd92036c12d ==============================
+[0m09:48:31.495843 [info ] [MainThread]: Running with dbt=1.7.19
+[0m09:48:31.495843 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\chan\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt deps', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m09:48:31.495843 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Chandana\Data_Engineering_Projects\airflow_dbt\dags\dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:48:31.495843 [debug] [MainThread]: Command `dbt deps` failed at 09:48:31.495843 after 0.14 seconds
+[0m09:48:31.495843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002174BE94290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021744EDDA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021744EDD710>]}
+[0m09:48:31.495843 [debug] [MainThread]: Flushing usage events

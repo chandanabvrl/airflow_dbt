@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: staging
+    database: dbt_db
+    schema: dbt_schema_airflow
+    tables:
+      - name: bookings_1
+      - name: bookings_2
+      - name: customers
